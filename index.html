@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postanimalistica: бетонные жабы и звери ручной работы</title>
+<meta name="description" content="Жабы и звери из архитектурного бетона ручной работы. Горшки для растений, лампы и фигурки для дома. Санкт-Петербург, отправка СДЭКом.">
+<meta name="theme-color" content="#c9c6be">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Postanimalistica: бетонные жабы ищут дом">
+<meta property="og:description" content="Жабы и звери из архитектурного бетона ручной работы. Горшки, лампы и фигурки для дома. Санкт-Петербург.">
+<meta property="og:image" content="https://k41705594-boop.github.io/postanimalistica/img/uzkorot-lampa.jpg">
+<meta property="og:url" content="https://k41705594-boop.github.io/postanimalistica/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Postanimalistica, на главную">Postanimalistica</a>
+  <nav class="top-nav" aria-label="Разделы">
+    <button class="nav-pill" data-go="catalog">Звери</button>
+    <button class="nav-pill" data-go="process">Как делаются</button>
+    <button class="nav-pill" data-go="order">Заказ и доставка</button>
+    <button class="nav-pill" data-go="about">О мастере</button>
+  </nav>
+  <a class="btn btn-solid btn-top" href="https://t.me/Polarease" target="_blank" rel="noopener">Написать Ольге</a>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <h1 id="hero-title" class="cast"><span>Бетонные</span> <span>жабы ищут</span> <span>дом</span></h1>
+      <p class="lead">Жабы и звери из архитектурного бетона, слепленные руками в Петербурге. Одни держат растения, другие светят, третьи едят ключи и мелочь.</p>
+      <div class="hero-cta">
+        <button class="btn btn-solid" data-go="catalog">Выбрать зверя</button>
+        <a class="btn btn-line" href="https://t.me/postanimalistica" target="_blank" rel="noopener">Канал в Телеграме</a>
+      </div>
+      <ul class="hero-facts">
+        <li><b>Каждый доделан вручную.</b> Глаза из стеклянных шариков, пятна из камней и муранского стекла.</li>
+        <li><b>Микрожаба в подарок</b> к каждой большой штуке.</li>
+        <li><b>Отправка СДЭКом.</b> В Петербурге можно забрать лично.</li>
+      </ul>
+    </div>
+
+    <div class="stage" aria-label="Лампа-узкорот">
+      <figure class="arch">
+        <img class="arch-day" src="img/uzkorot-lampa.jpg" alt="Бетонная лампа в виде жабы-узкорота с синими стеклянными глазами" width="800" height="533">
+        <img class="arch-night" src="img/uzkorot-svet.jpg" alt="Та же лампа-узкорот в темноте: светятся глаза и точки на спине" width="800" height="533" aria-hidden="true">
+        <figcaption><b>Лампа-узкорот, 7500 ₽.</b> С этой жабы всё началось.</figcaption>
+      </figure>
+
+      <button class="cord" id="lightSwitch" aria-pressed="false">
+        <span class="cord-line" aria-hidden="true"></span>
+        <span class="cord-bead" aria-hidden="true"></span>
+        <span class="cord-label">Выключить свет</span>
+      </button>
+
+      <button class="float float-a" data-open="vodonos-dengi" aria-label="Открыть: водонос">
+        <img src="img/vodonos-dengi.jpg" alt="" width="800" height="533">
+        <span class="chip">Водонос ест мелочь</span>
+      </button>
+      <button class="float float-b" data-open="pesec" aria-label="Открыть: песец летний">
+        <img src="img/pesec.jpg" alt="" width="800" height="533">
+        <span class="chip">Песец летний</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="board" id="board" aria-label="Разделы сайта">
+    <div class="tabs" role="tablist" aria-label="Разделы">
+      <button role="tab" class="tab" id="t-catalog" aria-controls="p-catalog" aria-selected="true" data-tab="catalog">Звери</button>
+      <button role="tab" class="tab" id="t-process" aria-controls="p-process" aria-selected="false" data-tab="process">Как делаются</button>
+      <button role="tab" class="tab" id="t-order" aria-controls="p-order" aria-selected="false" data-tab="order">Заказ и доставка</button>
+      <button role="tab" class="tab" id="t-about" aria-controls="p-about" aria-selected="false" data-tab="about">О мастере</button>
+    </div>
+
+    <!-- Каталог -->
+    <div class="panel is-active" id="p-catalog" role="tabpanel" aria-labelledby="t-catalog">
+      <div class="panel-head">
+        <h2 class="cast">Кого одомашнить</h2>
+        <div class="filters" role="group" aria-label="Фильтр">
+          <button class="filter is-on" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter" data-filter="pot" aria-pressed="false">Жабогоршки</button>
+          <button class="filter" data-filter="beast" aria-pressed="false">Нежабы</button>
+          <button class="filter" data-filter="lamp" aria-pressed="false">Лампы</button>
+          <button class="filter" data-filter="small" aria-pressed="false">Мелочь</button>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="note">Цены из канала мастера. Наличие меняется после каждого маркета, точный ответ даст Ольга. Свежие остатки с ценами: <a href="https://t.me/postanimalistica_shop" target="_blank" rel="noopener">@postanimalistica_shop</a>.</p>
+    </div>
+
+    <!-- Как делаются -->
+    <div class="panel" id="p-process" role="tabpanel" aria-labelledby="t-process" hidden>
+      <div class="split">
+        <div>
+          <h2 class="cast">Из пластилина в бетон</h2>
+          <ol class="steps">
+            <li><b>Мастер-модель.</b> Сначала зверь лепится из пластилина. Зимой это удобнее: у тёплой батареи пластилин мягкий, а модель держит форму.</li>
+            <li><b>Форма.</b> Вокруг модели лепится опалубка и заливается силикон. На сложную форму, как у скатокашпо, уходит около 50 часов.</li>
+            <li><b>Заливка.</b> В форму льётся архитектурный бетон. Потом распалубка, иногда в четыре утра перед поездом на маркет.</li>
+            <li><b>Доводка.</b> Шлифовка, стеклянные глаза, камни, пропитка и лак. Каждый экземпляр получается немного своим.</li>
+          </ol>
+          <div class="quote-card">
+            <p>«Больше года прошло, прежде чем до меня дошло, что так можно».</p>
+            <span>Ольга о камнях вместо краски: авантюрин, муранское стекло, перламутр, черноморская галька с ракушками.</span>
+          </div>
+        </div>
+        <div class="side">
+          <figure class="photo-tile">
+            <img src="img/forma.jpg" alt="Силиконовая форма и внутренняя вставка для бетонной фигурки" loading="lazy" width="800" height="600">
+            <figcaption>Внутренняя силиконка для тюленя. Смешная, но рабочая.</figcaption>
+          </figure>
+          <div class="fact-card">
+            <b>Про прочность.</b> Однажды стеллаж с водоносами рухнул на ламинат. Три из шести остались без единого скола. «Были бы шансы у керамики? Не думаю».
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Заказ и доставка -->
+    <div class="panel" id="p-order" role="tabpanel" aria-labelledby="t-order" hidden>
+      <div class="split">
+        <div>
+          <h2 class="cast">Как заказать</h2>
+          <ol class="steps">
+            <li><b>Выберите зверя</b> здесь или в канале и напишите Ольге в личку <a href="https://t.me/Polarease" target="_blank" rel="noopener">@Polarease</a>. Не в комментариях: их читают мошенники.</li>
+            <li><b>Посмотрите вживую.</b> Ольга покрутит приглянувшегося на камеру и ответит на вопросы.</li>
+            <li><b>Под заказ</b> можно выбрать цвет бетона, глаза, камни и «гравировку».</li>
+            <li><b>Получите посылку.</b> Отправка СДЭКом или Яндекс Доставкой, до Москвы СДЭК везёт 1–2 дня. Доставка оплачивается отдельно. В Петербурге можно забрать лично.</li>
+          </ol>
+          <a class="btn btn-solid" href="https://t.me/Polarease?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%9E%D0%BB%D1%8C%D0%B3%D0%B0!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20Postanimalistica.%20%D0%9F%D0%BE%D0%BC%D0%BE%D0%B3%D0%B8%D1%82%D0%B5%20%D0%B2%D1%8B%D0%B1%D1%80%D0%B0%D1%82%D1%8C%20%D0%B7%D0%B2%D0%B5%D1%80%D1%8F%3F" target="_blank" rel="noopener">Спросить у Ольги</a>
+        </div>
+        <div class="side">
+          <div class="fact-card">
+            <b>Уход.</b> Растение можно сажать прямо в бетон: он ничего не боится и растениям не вредит. Лампам уход не нужен, а уронить их сложно: даже маленькая весит больше килограмма.
+          </div>
+          <div class="fact-card">
+            <b>Подарок.</b> К каждой большой штуке микрожаба или нежаба на выбор.
+          </div>
+          <div class="fact-card">
+            <b>Вживую.</b> Ольга весь год стоит на маркетах Москвы и Петербурга: Гроубокс, LocalCeramicsFest, Urban Jungle Fest, ВауФест. Ближайшие даты в <a href="https://t.me/postanimalistica" target="_blank" rel="noopener">канале</a>.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- О мастере -->
+    <div class="panel" id="p-about" role="tabpanel" aria-labelledby="t-about" hidden>
+      <div class="split">
+        <div>
+          <h2 class="cast">Жаболепие</h2>
+          <p class="bio-motto">Test. Iterate. Stay curious.</p>
+          <div class="prose">
+            <p>Postanimalistica делает Ольга из Петербурга. Первой жабой в начале 2023 года стала лампа-узкорот из полимерной глины, она же стала первой проданной. «У меня в тот момент как будто лампочка зажглась на голове, как в мультике».</p>
+            <p>Потом был бетон и горшки, которые легче лить и продавать. 25 марта у бетонных жаб день рождения: в 2026 году им исполнилось два.</p>
+            <p>Сейчас в семье жабы, опоссумы, манулы, альпаки, капибары, песцы, крокодилы, скаты и тюлени. Лепится в основном ночью. По средам в канале лягушачьи мемы, иногда в кадр заходит кошка Мышь.</p>
+          </div>
+          <div class="links">
+            <a class="btn btn-solid" href="https://t.me/postanimalistica" target="_blank" rel="noopener">Канал Postanimalistica</a>
+            <a class="btn btn-line" href="https://vk.com/postanimalistica" target="_blank" rel="noopener">ВКонтакте</a>
+          </div>
+        </div>
+        <div class="side">
+          <figure class="photo-tile">
+            <img src="img/mikro.jpg" alt="Россыпь бетонных микрозверей на полке" loading="lazy" width="800" height="533">
+            <figcaption>Микрозвери появились из остатков силикона. И внезапно оказались нарасхват.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Postanimalistica, Санкт-Петербург</span>
+  <span class="demo">Демо-версия. Сделано в студии BLINK</span>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="m-title">
+  <div class="modal-inner">
+    <button class="modal-close" id="modalClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-photo"><img id="m-img" src="img/dozhdevaya.jpg" alt=""><button class="m-glow" id="m-glow" type="button" hidden>Погасить свет</button></div>
+    <div class="modal-info">
+      <span class="status" id="m-status"></span>
+      <h3 id="m-title" class="cast"></h3>
+      <p class="m-price" id="m-price"></p>
+      <p class="m-size" id="m-size"></p>
+      <p class="m-text" id="m-text"></p>
+      <a class="btn btn-solid btn-wide" id="m-order" href="https://t.me/Polarease" target="_blank" rel="noopener">Заказать в Телеграме</a>
+      <p class="m-hint">Откроется чат с Ольгой, текст про этого зверя уже будет набран.</p>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/main.js"></script>
+</body>
+</html>
